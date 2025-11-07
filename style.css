@@ -1,0 +1,125 @@
+@font-face {font-family:American Captian;
+     src: url(AmericanCaptain-MdEY.otf);
+
+}
+
+
+@font-face {
+  font-family: 'American Captain';
+  src: url('AmericanCaptain-MdEY.otf') format('opentype');
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* 🔥 Animated Marvel Title */
+.title {
+  font-family: 'American Captain', sans-serif;
+  background: linear-gradient(90deg, #a82920, #ff0000, #a82920);
+  background-size: 200% 100%;
+  color: white;
+  font-size: 90px;
+  text-align: center;
+  padding: 40px;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+  animation: marvelGlow 4s infinite linear;
+}
+
+@keyframes marvelGlow {
+  0% { background-position: 0% 50%; text-shadow: 0 0 20px #ff0000; }
+  50% { background-position: 100% 50%; text-shadow: 0 0 40px #ffcc00; }
+  100% { background-position: 0% 50%; text-shadow: 0 0 20px #ff0000; }
+}
+
+
+.quiz-container {
+  max-width: 700px;
+  background-color: #1c1c1c;
+  padding: 40px;
+  margin: 50px auto;
+  border: 3px solid #a82920;
+  border-radius: 10px;
+  box-shadow: 0 0 20px #a82920;
+  animation: pulse 2s infinite alternate;
+}
+
+@keyframes pulse {
+  from { box-shadow: 0 0 10px #a82920; }
+  to { box-shadow: 0 0 30px #ff0000; }
+}
+
+
+.question {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h2 {
+  color: #ffcc00;
+  font-size: 24px;
+}
+
+label {
+  font-size: 20px;
+  display: block;
+  margin-top: 5px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+label:hover {
+  color: #ff0000;
+}
+
+
+.center {
+  text-align: center;
+}
+
+button {
+  background-color: #a82920;
+  color: white;
+  font-size: 24px;
+  border: none;
+  padding: 15px 40px;
+  cursor: pointer;
+  font-family: 'American Captain', sans-serif;
+  letter-spacing: 3px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #d1342b;
+  box-shadow: 0 0 20px #ff0000;
+  transform: scale(1.05);
+}
+
+/* Result Display */
+#result {
+  margin-top: 30px;
+  font-size: 28px;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #ff0000;
+  transition: opacity 1s ease;
+}
+
+
+   
